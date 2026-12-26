@@ -1,0 +1,47 @@
+{
+  "item": {
+    "id": "979881646487",
+    "restype": "watchface",
+    "name": "手办柜·灭霸",
+    "description": "紫色舷灯勾勒出灭霸的轮廓。暗金转台转动时，金色护甲和手套上的宝石依次转到眼前。\n\n亮屏后手办自动旋转，舱顶显示时分，舱底的数字和光弧显示剩余电量。息屏时只保留时分。\n\n本表盘为非官方二次创作，角色及商标归各自权利人所有。模型许可不代表角色商业授权。本作品与角色权利人、小米及 AstroBox 无官方合作关系。\n\n模型《Thanos 4K Retextured》由 JonnyMANSON 发布于 Sketchfab。调整双臂和手套姿态，重新布光。\nhttps://sketchfab.com/3d-models/thanos-4k-retextured-33a76fa5ad654715acc2eef792f6832a\nCC BY 4.0  https://creativecommons.org/licenses/by/4.0/",
+    "preview": [
+      "media/1.webp",
+      "media/2.webp",
+      "media/3.webp"
+    ],
+    "icon": "media/icon.webp",
+    "cover": "media/cover.webp",
+    "author": [
+      {
+        "name": "914173667",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "downloads/b10.bin",
+      "versionCode": 65536
+    },
+    "xmb10nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/b10.bin",
+      "versionCode": 65536
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/b11.bin",
+      "versionCode": 65536
+    },
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/b11.bin",
+      "versionCode": 65536
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
